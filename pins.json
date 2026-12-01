@@ -3,7 +3,6 @@
     "solen_hero": "https://jamienicolebooks.com/assets/images/image10.jpg",
     "memoir_cover": "https://jamienicolebooks.com/assets/images/image09.jpg",
     "solen_book": "https://jamienicolebooks.com/assets/images/image07.jpg",
-    "activity_book": "https://jamienicolebooks.com/assets/images/image05.jpg",
     "telescope": "stills/telescope.jpg",
     "solen_flight": "stills/solen_flight.jpg",
     "milo": "stills/milo.jpg",
@@ -23,15 +22,12 @@
     {
       "id": "s01",
       "theme": "solen",
-      "template": "art",
-      "art": "activity_book",
+      "template": "list",
       "board": "kids",
       "link": "solen",
-      "pill": "GIFT IDEA · AGES 5 TO 7",
       "headline": "A screen-free stocking stuffer for curious kids",
-      "sub": "18 dragon and space activities · paperback or printable",
       "title": "Screen-Free Stocking Stuffer for Kids 5 to 7: Solen Explore & Discover Activity Book",
-      "description": "A small gift that keeps little hands busy over the holidays. Solen Explore & Discover is a 48-page activity book for ages 5 to 7 with 18 activities to color, connect, solve and imagine, plus a short comic, answer keys and a completion certificate. Paperback, no printer needed, or a printable PDF to print at home.",
+      "description": "A small gift that keeps little hands busy over the holidays. Solen Explore & Discover is a 48-page activity book for ages 5 to 7 with 18 activities to color, connect, solve and imagine, plus answer keys and a completion certificate. Paperback, no printer needed, or a printable PDF to print at home.",
       "keywords": [
         "screen free activities for kids",
         "activities for kids ages 5-7",
@@ -39,6 +35,12 @@
         "printable activities for kids",
         "stocking stuffers for kids",
         "christmas gifts for kids"
+      ],
+      "items": [
+        "18 dragon and space activities",
+        "Made for ages 5 to 7",
+        "Paperback, no printer needed",
+        "Or a printable PDF for home"
       ]
     },
     {
@@ -116,7 +118,6 @@
       "id": "s04",
       "theme": "solen",
       "template": "list",
-      "art": "activity_book",
       "board": "kids",
       "link": "solen",
       "headline": "Winter break activities for 5 to 7 year olds",
@@ -250,15 +251,12 @@
     {
       "id": "s08",
       "theme": "solen",
-      "template": "art",
-      "art": "activity_book",
+      "template": "list",
       "board": "kids",
       "link": "solen",
-      "pill": "NO PRINTER NEEDED",
       "headline": "A road trip activity book for ages 5 to 7",
-      "sub": "48 pages · 18 activities · answer keys included",
       "title": "Road Trip Activity Book for Kids Ages 5 to 7, No Printer Needed",
-      "description": "Holiday travel coming up? Solen Explore & Discover is a 48-page paperback activity book with 18 dragon and space activities, a short comic, grown-up guidance and answer keys. Toss it in the car bag.",
+      "description": "Holiday travel coming up? Solen Explore & Discover is a 48-page paperback activity book with 18 dragon and space activities, grown-up guidance and answer keys. Toss it in the car bag.",
       "keywords": [
         "screen free activities for kids",
         "activities for kids ages 5-7",
@@ -266,6 +264,12 @@
         "printable activities for kids",
         "road trip activities for kids",
         "travel activities for kids"
+      ],
+      "items": [
+        "48 pages, 18 activities",
+        "Answer keys included",
+        "No printer needed",
+        "Fits in the car bag"
       ]
     },
     {
@@ -311,13 +315,10 @@
     {
       "id": "s10",
       "theme": "solen",
-      "template": "art",
-      "art": "activity_book",
+      "template": "list",
       "board": "kids",
       "link": "solen",
-      "pill": "PRINTABLE PDF · PRINT AT HOME",
       "headline": "Printable activity pages for kindergarten and first grade",
-      "sub": "27 US Letter pages · 18 activities",
       "title": "Printable Activity Pages for Kindergarten and First Grade: Dragon and Space Theme",
       "description": "27 printable US Letter pages with 18 activities for ages 5 to 7: coloring, dot-to-dots, puzzles and more from the world of Solen. Instant digital download, print as many as your kids need at home.",
       "keywords": [
@@ -327,6 +328,11 @@
         "printable activities for kids",
         "first grade worksheets",
         "kindergarten printables"
+      ],
+      "items": [
+        "27 US Letter pages",
+        "18 dragon and space activities",
+        "Print at home as often as you need"
       ]
     },
     {
@@ -583,13 +589,10 @@
     {
       "id": "s17",
       "theme": "solen",
-      "template": "art",
-      "art": "activity_book",
+      "template": "list",
       "board": "kids",
       "link": "solen",
-      "pill": "SPACE PUZZLES AND COLORING",
       "headline": "Space activities for kids: stars, rockets and dragons",
-      "sub": "18 activities for ages 5 to 7",
       "title": "Space Activities for Kids Ages 5 to 7: Puzzles, Dot-to-Dots and Coloring",
       "description": "Dot-to-dot stars, rockets and telescopes, coloring pages and puzzles with a dragon guide. Solen Explore & Discover, in paperback or as a printable PDF for home and homeschool.",
       "keywords": [
@@ -597,6 +600,12 @@
         "activities for kids ages 5-7",
         "kindergarten activities",
         "printable activities for kids"
+      ],
+      "items": [
+        "Dot-to-dots",
+        "Coloring pages",
+        "Puzzles",
+        "Made for ages 5 to 7"
       ]
     },
     {
@@ -671,7 +680,7 @@
         "kindergarten activities",
         "printable activities for kids"
       ],
-      "art": "activity_book",
+      "art": "solen_hero",
       "pill": "SCREEN-FREE · AGES 5 TO 7",
       "headline": "A little time for imagination",
       "sub": "Free Solen activity pack · free reflection pages for grown-ups"
