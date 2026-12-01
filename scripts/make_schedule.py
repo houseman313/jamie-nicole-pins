@@ -24,7 +24,7 @@ ap.add_argument("--video-days", default="2")
 a = ap.parse_args()
 data = json.load(open(os.path.join(ROOT, "pins.json"), encoding="utf-8"))
 pins = {p["id"]: p for p in data["pins"]}
-ORDER_LAST = ["s06", "s16"]  # text-only Solen quotes go last: art and activity pins lead for parents
+ORDER_LAST = ["s06"]  # the one text-only Solen quote goes last: art and activity pins lead for parents
 order = ORDER_FIRST + [i for i in pins if i not in ORDER_FIRST + ORDER_LAST] + ORDER_LAST
 days = {int(x) for x in a.days.split(",")}
 hh, mm = map(int, a.time.split(":"))

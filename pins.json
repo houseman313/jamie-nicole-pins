@@ -1,737 +1,740 @@
 {
- "art": {
-  "solen_hero": "https://jamienicolebooks.com/assets/images/image10.jpg",
-  "memoir_cover": "https://jamienicolebooks.com/assets/images/image09.jpg",
-  "solen_book": "https://jamienicolebooks.com/assets/images/image07.jpg",
-  "activity_book": "https://jamienicolebooks.com/assets/images/image05.jpg",
-  "yt_stars": "https://i.ytimg.com/vi/8K9BJ90YdwU/maxresdefault.jpg",
-  "yt_constellation": "https://i.ytimg.com/vi/xJzTOHWJfPI/maxresdefault.jpg",
-  "yt_guide": "https://i.ytimg.com/vi/VItXENkidpw/maxresdefault.jpg"
- },
- "links": {
-  "solen": "https://jamienicolebooks.com/?utm_source=pinterest&utm_medium=social&utm_campaign=solen#solen",
-  "reflection": "https://jamienicolebooks.com/?utm_source=pinterest&utm_medium=social&utm_campaign=reflection#reflection-room",
-  "memoir": "https://jamienicolebooks.com/?utm_source=pinterest&utm_medium=social&utm_campaign=memoir#community"
- },
- "boards": {
-  "kids": "Screen-Free Activities for Kids 5 to 7",
-  "solen": "Solen and the Treasure Beyond Gold",
-  "healing": "Healing Childhood Wounds"
- },
- "pins": [
-  {
-   "id": "s01",
-   "theme": "solen",
-   "template": "art",
-   "art": "activity_book",
-   "board": "kids",
-   "link": "solen",
-   "pill": "GIFT IDEA · AGES 5 TO 7",
-   "headline": "A screen-free stocking stuffer for curious kids",
-   "sub": "18 dragon and space activities · paperback or printable",
-   "title": "Screen-Free Stocking Stuffer for Kids 5 to 7: Solen Explore & Discover Activity Book",
-   "description": "A small gift that keeps little hands busy over the holidays. Solen Explore & Discover is a 48-page activity book for ages 5 to 7 with 18 activities to color, connect, solve and imagine, plus a short comic, answer keys and a completion certificate. Paperback, no printer needed, or a printable PDF to print at home.",
-   "keywords": [
-    "screen free activities for kids",
-    "activities for kids ages 5-7",
-    "kindergarten activities",
-    "printable activities for kids",
-    "stocking stuffers for kids",
-    "christmas gifts for kids"
-   ]
+  "art": {
+    "solen_hero": "https://jamienicolebooks.com/assets/images/image10.jpg",
+    "memoir_cover": "https://jamienicolebooks.com/assets/images/image09.jpg",
+    "solen_book": "https://jamienicolebooks.com/assets/images/image07.jpg",
+    "activity_book": "https://jamienicolebooks.com/assets/images/image05.jpg",
+    "telescope": "stills/telescope.jpg",
+    "solen_flight": "stills/solen_flight.jpg",
+    "milo": "stills/milo.jpg",
+    "milo_solo": "stills/milo_solo.jpg"
   },
-  {
-   "id": "r01",
-   "theme": "memoir",
-   "template": "quote",
-   "board": "healing",
-   "link": "reflection",
-   "quote": "Your worth was always there. Healing is the journey back to it.",
-   "attribution": "Jamie Nicole, I Am Enough",
-   "title": "Healing Quote for Self-Worth: Your Worth Was Always There, from the Memoir I Am Enough",
-   "description": "A gentle reminder for anyone rebuilding their sense of self-worth. From Jamie Nicole's memoir I Am Enough. Visit the free Reflection Room for five journal prompts about self-worth and old patterns. No signup, nothing to submit.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
+  "links": {
+    "solen": "https://jamienicolebooks.com/?utm_source=pinterest&utm_medium=social&utm_campaign=solen#solen",
+    "reflection": "https://jamienicolebooks.com/?utm_source=pinterest&utm_medium=social&utm_campaign=reflection#reflection-room",
+    "memoir": "https://jamienicolebooks.com/?utm_source=pinterest&utm_medium=social&utm_campaign=memoir#community"
   },
-  {
-   "id": "s02",
-   "theme": "solen",
-   "template": "art",
-   "art": "solen_hero",
-   "board": "kids",
-   "link": "solen",
-   "pill": "FREE · 7 PAGES · PRINT AT HOME",
-   "headline": "Free dragon activity pack for kids",
-   "sub": "Coloring and activity pages from the world of Solen",
-   "title": "Free Printable Dragon Activity Pack for Kids: 7 Pages to Print at Home",
-   "description": "Seven free printable pages from the world of Solen, a blue and gold dragon who guards the hidden skies. Great for quiet time, rainy days, holiday breaks and classroom early finishers. Download the free pack on Jamie Nicole's author site.",
-   "keywords": [
-    "screen free activities for kids",
-    "activities for kids ages 5-7",
-    "kindergarten activities",
-    "printable activities for kids"
-   ]
+  "boards": {
+    "kids": "Screen-Free Activities for Kids 5 to 7",
+    "solen": "Solen and the Treasure Beyond Gold",
+    "healing": "Healing Childhood Wounds"
   },
-  {
-   "id": "s03",
-   "theme": "solen",
-   "template": "art",
-   "art": "solen_book",
-   "board": "solen",
-   "link": "solen",
-   "pill": "DRAGON STORYBOOK FOR YOUNG READERS",
-   "headline": "A dragon, a hidden world, and treasures beyond gold",
-   "sub": "Solen and the Treasure Beyond Gold",
-   "title": "Solen and the Treasure Beyond Gold: A Dragon Adventure Book for Young Readers",
-   "description": "Two friends find a hidden doorway in their attic and step into a world of floating islands, ancient skies and unexpected friendship. A heartfelt fantasy adventure about curiosity, courage and kindness. Paperback and Kindle.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories"
-   ]
+  "pins": [
+    {
+      "id": "s01",
+      "theme": "solen",
+      "template": "art",
+      "art": "activity_book",
+      "board": "kids",
+      "link": "solen",
+      "pill": "GIFT IDEA · AGES 5 TO 7",
+      "headline": "A screen-free stocking stuffer for curious kids",
+      "sub": "18 dragon and space activities · paperback or printable",
+      "title": "Screen-Free Stocking Stuffer for Kids 5 to 7: Solen Explore & Discover Activity Book",
+      "description": "A small gift that keeps little hands busy over the holidays. Solen Explore & Discover is a 48-page activity book for ages 5 to 7 with 18 activities to color, connect, solve and imagine, plus a short comic, answer keys and a completion certificate. Paperback, no printer needed, or a printable PDF to print at home.",
+      "keywords": [
+        "screen free activities for kids",
+        "activities for kids ages 5-7",
+        "kindergarten activities",
+        "printable activities for kids",
+        "stocking stuffers for kids",
+        "christmas gifts for kids"
+      ]
+    },
+    {
+      "id": "r01",
+      "theme": "memoir",
+      "template": "quote",
+      "board": "healing",
+      "link": "reflection",
+      "quote": "Your worth was always there. Healing is the journey back to it.",
+      "attribution": "Jamie Nicole, I Am Enough",
+      "title": "Healing Quote for Self-Worth: Your Worth Was Always There, from the Memoir I Am Enough",
+      "description": "A gentle reminder for anyone rebuilding their sense of self-worth. From Jamie Nicole's memoir I Am Enough. Visit the free Reflection Room for five journal prompts about self-worth and old patterns. No signup, nothing to submit.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s02",
+      "theme": "solen",
+      "template": "art",
+      "art": "solen_hero",
+      "board": "kids",
+      "link": "solen",
+      "pill": "FREE · 7 PAGES · PRINT AT HOME",
+      "headline": "Free dragon activity pack for kids",
+      "sub": "Coloring and activity pages from the world of Solen",
+      "title": "Free Printable Dragon Activity Pack for Kids: 7 Pages to Print at Home",
+      "description": "Seven free printable pages from the world of Solen, a blue and gold dragon who guards the hidden skies. Great for quiet time, rainy days, holiday breaks and classroom early finishers. Download the free pack on Jamie Nicole's author site.",
+      "keywords": [
+        "screen free activities for kids",
+        "activities for kids ages 5-7",
+        "kindergarten activities",
+        "printable activities for kids"
+      ]
+    },
+    {
+      "id": "s03",
+      "theme": "solen",
+      "template": "art",
+      "art": "solen_book",
+      "board": "solen",
+      "link": "solen",
+      "pill": "DRAGON STORYBOOK FOR YOUNG READERS",
+      "headline": "A dragon, a hidden world, and treasures beyond gold",
+      "sub": "Solen and the Treasure Beyond Gold",
+      "title": "Solen and the Treasure Beyond Gold: A Dragon Adventure Book for Young Readers",
+      "description": "Two friends find a hidden doorway in their attic and step into a world of floating islands, ancient skies and unexpected friendship. A heartfelt fantasy adventure about curiosity, courage and kindness. Paperback and Kindle.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories"
+      ]
+    },
+    {
+      "id": "r02",
+      "theme": "memoir",
+      "template": "prompt",
+      "board": "healing",
+      "link": "reflection",
+      "prompt": "When you feel rejected, ignored, or criticized, whose voice do you hear first?",
+      "title": "Journal Prompt for Healing: Whose Voice Do You Hear First?",
+      "description": "A reflection prompt about the inner critic and where it comes from. One of five free journal prompts inspired by the memoir I Am Enough. Read them in the Reflection Room on Jamie Nicole's site. No signup required.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s04",
+      "theme": "solen",
+      "template": "list",
+      "art": "activity_book",
+      "board": "kids",
+      "link": "solen",
+      "headline": "Winter break activities for 5 to 7 year olds",
+      "items": [
+        "Explore a hidden world",
+        "Color dragons and stars",
+        "Connect the dots",
+        "Solve puzzles",
+        "Imagine your own adventure"
+      ],
+      "title": "Screen-Free Winter Break Activities for 5, 6 and 7 Year Olds",
+      "description": "Calm, screen-free activities for winter break: explore, color, connect, solve and imagine with Solen the dragon. Solen Explore & Discover has 18 activities for ages 5 to 7, in paperback or as a printable PDF. Free 7-page sample pack on the author site.",
+      "keywords": [
+        "screen free activities for kids",
+        "activities for kids ages 5-7",
+        "kindergarten activities",
+        "printable activities for kids",
+        "winter break activities for kids"
+      ]
+    },
+    {
+      "id": "r03",
+      "theme": "memoir",
+      "template": "quote",
+      "board": "healing",
+      "link": "reflection",
+      "quote": "Your needs do not make you difficult.",
+      "attribution": "Jamie Nicole",
+      "title": "Self-Worth Quote for Healing: Your Needs Do Not Make You Difficult",
+      "description": "For anyone who learned to apologize for having needs. From the free Reflection Room on Jamie Nicole's site, with five gentle journal prompts inspired by her memoir I Am Enough.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s05",
+      "theme": "solen",
+      "template": "art",
+      "art": "solen_hero",
+      "board": "solen",
+      "link": "solen",
+      "pill": "A GIFT FOR YOUNG DRAGON LOVERS",
+      "headline": "For the kid who loves dragons",
+      "sub": "Storybook · activity book · free printable pack",
+      "title": "Gift Idea for Kids Who Love Dragons: Solen Storybook and Activity Book",
+      "description": "A dragon gift set for young readers: Solen and the Treasure Beyond Gold, a heartfelt fantasy adventure, plus Solen Explore & Discover, an activity book for ages 5 to 7. Start with the free printable pack on the author site.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories",
+        "gifts for kids who love dragons",
+        "christmas gifts for kids"
+      ]
+    },
+    {
+      "id": "r04",
+      "theme": "memoir",
+      "template": "prompt",
+      "board": "healing",
+      "link": "reflection",
+      "prompt": "What helps you feel safe in the present: a sound, scent, texture, place, routine, or person?",
+      "title": "Journal Prompt for Feeling Safe: What Grounds You Right Now?",
+      "description": "A grounding journal prompt about safety in the present moment. One of five free reflection prompts inspired by the memoir I Am Enough. No signup, nothing collected. Read at your own pace.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s06",
+      "theme": "solen",
+      "template": "quote",
+      "board": "solen",
+      "link": "solen",
+      "quote": "The greatest adventures often begin with curiosity.",
+      "attribution": "from the world of Solen",
+      "title": "Quote for Kids About Curiosity: The Greatest Adventures Begin with Curiosity",
+      "description": "A quote for curious kids from Solen and the Treasure Beyond Gold, a fantasy adventure about two friends, a dragon of light and a hidden world beyond their attic door. Free printable activity pack on the author site.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories"
+      ]
+    },
+    {
+      "id": "s07",
+      "theme": "solen",
+      "template": "list",
+      "art": "solen_hero",
+      "board": "solen",
+      "link": "solen",
+      "headline": "Meet the friends of Solen",
+      "items": [
+        "Solen: guardian of the hidden skies",
+        "Milo: a ragdoll cat with mysterious instincts",
+        "Enzo and Christian: two friends whose curiosity opened the path"
+      ],
+      "title": "Meet the Characters of Solen: A Dragon, a Ragdoll Cat and Two Curious Friends",
+      "description": "Solen is a dragon of light and balance. Milo is a quiet ragdoll cat who always seems to know more than he says. Enzo and Christian are two friends who find a hidden doorway in their attic. Meet them in Solen and the Treasure Beyond Gold.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories"
+      ]
+    },
+    {
+      "id": "r05",
+      "theme": "memoir",
+      "template": "quote",
+      "board": "healing",
+      "link": "reflection",
+      "quote": "Your pain does not need someone else's permission to be real.",
+      "attribution": "Jamie Nicole",
+      "title": "Healing Quote About Pain and Validation: Your Pain Does Not Need Permission to Be Real",
+      "description": "A validating reminder from the Reflection Room, a free space with five journal prompts inspired by the memoir I Am Enough by Jamie Nicole.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s08",
+      "theme": "solen",
+      "template": "art",
+      "art": "activity_book",
+      "board": "kids",
+      "link": "solen",
+      "pill": "NO PRINTER NEEDED",
+      "headline": "A road trip activity book for ages 5 to 7",
+      "sub": "48 pages · 18 activities · answer keys included",
+      "title": "Road Trip Activity Book for Kids Ages 5 to 7, No Printer Needed",
+      "description": "Holiday travel coming up? Solen Explore & Discover is a 48-page paperback activity book with 18 dragon and space activities, a short comic, grown-up guidance and answer keys. Toss it in the car bag.",
+      "keywords": [
+        "screen free activities for kids",
+        "activities for kids ages 5-7",
+        "kindergarten activities",
+        "printable activities for kids",
+        "road trip activities for kids",
+        "travel activities for kids"
+      ]
+    },
+    {
+      "id": "s09",
+      "theme": "solen",
+      "template": "art",
+      "art": "telescope",
+      "board": "solen",
+      "link": "solen",
+      "pill": "FOR CURIOUS KIDS",
+      "headline": "What if stars aren't just balls of gas?",
+      "sub": "Wonder and starlight from the world of Solen",
+      "title": "Space Wonder for Kids: What If Stars Aren't Just Balls of Gas?",
+      "description": "A question to spark wonder at bedtime, from the world of Solen. Pair it with the space and dragon activities in Solen Explore & Discover, or start with the free printable pack.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories"
+      ]
+    },
+    {
+      "id": "r06",
+      "theme": "memoir",
+      "template": "art",
+      "art": "memoir_cover",
+      "board": "healing",
+      "link": "memoir",
+      "pill": "A MEMOIR OF SURVIVAL AND SELF-WORTH",
+      "headline": "How childhood shapes the way we measure our worth",
+      "sub": "I Am Enough by Jamie Nicole",
+      "title": "I Am Enough: A Survival Memoir About Childhood Trauma, Patterns and Self-Worth",
+      "description": "Jamie Nicole's memoir explores how childhood trauma can shape adult relationships, repeated patterns and the way we learn to measure our worth, and what it took to break those cycles and reclaim her voice. Paperback and Kindle.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing",
+        "books about childhood trauma",
+        "survival memoir"
+      ]
+    },
+    {
+      "id": "s10",
+      "theme": "solen",
+      "template": "art",
+      "art": "activity_book",
+      "board": "kids",
+      "link": "solen",
+      "pill": "PRINTABLE PDF · PRINT AT HOME",
+      "headline": "Printable activity pages for kindergarten and first grade",
+      "sub": "27 US Letter pages · 18 activities",
+      "title": "Printable Activity Pages for Kindergarten and First Grade: Dragon and Space Theme",
+      "description": "27 printable US Letter pages with 18 activities for ages 5 to 7: coloring, dot-to-dots, puzzles and more from the world of Solen. Instant digital download, print as many as your kids need at home.",
+      "keywords": [
+        "screen free activities for kids",
+        "activities for kids ages 5-7",
+        "kindergarten activities",
+        "printable activities for kids",
+        "first grade worksheets",
+        "kindergarten printables"
+      ]
+    },
+    {
+      "id": "r07",
+      "theme": "memoir",
+      "template": "prompt",
+      "board": "healing",
+      "link": "reflection",
+      "prompt": "What truth about your own experience have you minimized because someone told you it was not important?",
+      "title": "Journal Prompt: What Have You Minimized About Your Own Story?",
+      "description": "A reflection prompt about believing yourself. From the free Reflection Room on Jamie Nicole's site, five journal prompts inspired by her memoir I Am Enough.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s11",
+      "theme": "solen",
+      "template": "art",
+      "art": "solen_flight",
+      "board": "solen",
+      "link": "solen",
+      "pill": "BEDTIME WONDER",
+      "headline": "A dragon of light above the clouds",
+      "sub": "From the world of Solen",
+      "title": "Dreamy Bedtime Story Moment for Kids: A Dragon of Light Above the Clouds",
+      "description": "A starry moment from the world of Solen, a dragon of light who guards the hidden skies. Read the full adventure in Solen and the Treasure Beyond Gold, or try the free printable activity pack.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories"
+      ]
+    },
+    {
+      "id": "r08",
+      "theme": "memoir",
+      "template": "quote",
+      "board": "healing",
+      "link": "reflection",
+      "quote": "You do not have to solve your entire past today.",
+      "attribution": "Jamie Nicole",
+      "title": "Gentle Healing Quote: You Do Not Have to Solve Your Entire Past Today",
+      "description": "Healing is not a race. A gentle reminder from the Reflection Room, a free page of five journal prompts inspired by the memoir I Am Enough.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s12",
+      "theme": "solen",
+      "template": "art",
+      "board": "solen",
+      "link": "solen",
+      "title": "Dragon Book Quote for Kids: The Wisest Guide Doesn't Have Wings",
+      "description": "A little wisdom for young readers from the world of Solen, where a dragon of light, a mysterious ragdoll cat and two curious friends share a hidden adventure. Free printable activity pack on the author site.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories"
+      ],
+      "art": "milo",
+      "pill": "FROM THE WORLD OF SOLEN",
+      "headline": "The wisest guide doesn't have wings",
+      "sub": "Solen and the Treasure Beyond Gold · a dragon adventure for young readers"
+    },
+    {
+      "id": "r09",
+      "theme": "memoir",
+      "template": "list",
+      "board": "healing",
+      "link": "reflection",
+      "headline": "5 journal prompts for healing old patterns",
+      "items": [
+        "What you learned about asking for help",
+        "Whose voice you hear when criticized",
+        "A pattern that felt familiar but not safe",
+        "A truth you have minimized",
+        "What helps you feel safe now"
+      ],
+      "title": "5 Journal Prompts for Healing Old Patterns and Rebuilding Self-Worth",
+      "description": "Five free reflection prompts inspired by the memoir I Am Enough: asking for help, the inner critic, familiar patterns, believing yourself and feeling safe. Copy them into your journal. No signup, nothing submitted.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s13",
+      "theme": "solen",
+      "template": "art",
+      "art": "solen_book",
+      "board": "solen",
+      "link": "solen",
+      "pill": "BEGAN AS A STORY BETWEEN MOTHER AND SON",
+      "headline": "A story first imagined by a mom and her son",
+      "sub": "Solen and the Treasure Beyond Gold",
+      "title": "A Dragon Story First Imagined by a Mom and Her Son: Solen and the Treasure Beyond Gold",
+      "description": "Solen began as a shared world of dragons, wonder and adventure imagined by author Jamie Nicole and her son. Now it is a children's fantasy book about curiosity, courage, kindness and treasures beyond gold.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories"
+      ]
+    },
+    {
+      "id": "r10",
+      "theme": "memoir",
+      "template": "quote",
+      "board": "healing",
+      "link": "reflection",
+      "quote": "Your worth was never something another person had the authority to give or take away.",
+      "attribution": "Jamie Nicole",
+      "title": "Self-Worth Quote: Your Worth Was Never Theirs to Take",
+      "description": "A reminder for anyone who has measured their worth through someone else's eyes. From the free Reflection Room inspired by the memoir I Am Enough by Jamie Nicole.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s14",
+      "theme": "solen",
+      "template": "list",
+      "art": "solen_hero",
+      "board": "kids",
+      "link": "solen",
+      "headline": "Quiet-time ideas for kids who love dragons",
+      "items": [
+        "Read a dragon adventure together",
+        "Color a page from the free pack",
+        "Join the dots to find a star",
+        "Draw your own hidden world"
+      ],
+      "title": "Quiet-Time Ideas for Kids Who Love Dragons (Free Printables)",
+      "description": "Easy, calm quiet-time ideas for dragon-loving kids ages 5 to 7, with a free 7-page printable pack from the world of Solen. Perfect for afternoons, rainy days and holiday breaks.",
+      "keywords": [
+        "screen free activities for kids",
+        "activities for kids ages 5-7",
+        "kindergarten activities",
+        "printable activities for kids"
+      ]
+    },
+    {
+      "id": "r11",
+      "theme": "memoir",
+      "template": "prompt",
+      "board": "healing",
+      "link": "reflection",
+      "prompt": "Think about a relationship that felt familiar, even when it did not feel safe. What pattern can you see now?",
+      "title": "Journal Prompt on Familiar Patterns in Relationships",
+      "description": "A reflection prompt about recognizing old patterns without blaming yourself. One of five free journal prompts inspired by the memoir I Am Enough by Jamie Nicole.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s15",
+      "theme": "solen",
+      "template": "art",
+      "art": "solen_hero",
+      "board": "solen",
+      "link": "solen",
+      "pill": "A STORY ABOUT WHAT REALLY MATTERS",
+      "headline": "Teach kids the treasure that's worth more than gold",
+      "sub": "Friendship · courage · kindness · self-worth",
+      "title": "A Children's Book About Self-Worth, Friendship and Kindness: Solen",
+      "description": "Solen and the Treasure Beyond Gold is a heartfelt fantasy adventure about curiosity, courage, kindness and the treasures that matter more than gold. A gentle way to talk with kids about friendship and self-worth.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories"
+      ]
+    },
+    {
+      "id": "r12",
+      "theme": "memoir",
+      "template": "art",
+      "art": "memoir_cover",
+      "board": "healing",
+      "link": "memoir",
+      "pill": "NOW AVAILABLE",
+      "headline": "A survival memoir about reclaiming your voice",
+      "sub": "I Am Enough by Jamie Nicole",
+      "title": "I Am Enough: A Survival Memoir About Reclaiming Your Voice",
+      "description": "Jamie Nicole shares what it took to break painful cycles, reclaim her voice and stop looking outside herself for validation. Paperback and Kindle. Free reflection prompts on her site.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing",
+        "survival memoir",
+        "books by women"
+      ]
+    },
+    {
+      "id": "s16",
+      "theme": "solen",
+      "template": "art",
+      "board": "solen",
+      "link": "solen",
+      "title": "Milo the Ragdoll Cat: A Mysterious Guide in a Kids' Dragon Adventure",
+      "description": "Milo is a wandering ragdoll cat with mysterious instincts, and one of the heroes of Solen and the Treasure Beyond Gold. A fantasy adventure for young readers who love cats and dragons.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories",
+        "ragdoll cat"
+      ],
+      "art": "milo_solo",
+      "pill": "MEET MILO",
+      "headline": "A ragdoll cat who always seems to know more than he says.",
+      "sub": "From Solen and the Treasure Beyond Gold"
+    },
+    {
+      "id": "r13",
+      "theme": "memoir",
+      "template": "list",
+      "board": "healing",
+      "link": "reflection",
+      "headline": "A quiet space to listen to yourself",
+      "items": [
+        "5 free reflection prompts",
+        "No signup required",
+        "Nothing is submitted",
+        "Read at your own pace"
+      ],
+      "title": "Free Journal Prompts for Self-Reflection: The Reflection Room",
+      "description": "A calm, free page with five reflection prompts inspired by the memoir I Am Enough. Choose one, copy it or save all five. No signup and nothing collected.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s17",
+      "theme": "solen",
+      "template": "art",
+      "art": "activity_book",
+      "board": "kids",
+      "link": "solen",
+      "pill": "SPACE PUZZLES AND COLORING",
+      "headline": "Space activities for kids: stars, rockets and dragons",
+      "sub": "18 activities for ages 5 to 7",
+      "title": "Space Activities for Kids Ages 5 to 7: Puzzles, Dot-to-Dots and Coloring",
+      "description": "Dot-to-dot stars, rockets and telescopes, coloring pages and puzzles with a dragon guide. Solen Explore & Discover, in paperback or as a printable PDF for home and homeschool.",
+      "keywords": [
+        "screen free activities for kids",
+        "activities for kids ages 5-7",
+        "kindergarten activities",
+        "printable activities for kids"
+      ]
+    },
+    {
+      "id": "r14",
+      "theme": "memoir",
+      "template": "prompt",
+      "board": "healing",
+      "link": "reflection",
+      "prompt": "What did you learn as a child about what happened when you asked for comfort, protection, or help?",
+      "title": "Inner Child Journal Prompt: What Did You Learn About Asking for Help?",
+      "description": "A reflection prompt about how childhood lessons shape what we let ourselves ask for today. From the free Reflection Room inspired by the memoir I Am Enough.",
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing"
+      ]
+    },
+    {
+      "id": "s18",
+      "theme": "solen",
+      "template": "art",
+      "art": "solen_hero",
+      "board": "kids",
+      "link": "solen",
+      "pill": "FREE PRINTABLE PACK",
+      "headline": "Print, color and explore with Solen the dragon",
+      "sub": "7 free pages · download on the author site",
+      "title": "Free Dragon Coloring and Activity Printables for Kids",
+      "description": "Grab seven free printable pages from the world of Solen. When your kids want more, Solen Explore & Discover has 18 activities for ages 5 to 7.",
+      "keywords": [
+        "screen free activities for kids",
+        "activities for kids ages 5-7",
+        "kindergarten activities",
+        "printable activities for kids"
+      ]
+    },
+    {
+      "id": "r15",
+      "theme": "memoir",
+      "template": "list",
+      "board": "healing",
+      "link": "reflection",
+      "headline": "When survival is over, what comes next?",
+      "title": "When Survival Is Over: A Printable Reflection Journal for Healing",
+      "description": "A printable reflection journal from Jamie Nicole, author of I Am Enough. Choose a page, find a quiet moment and write at your own pace. Start with five free prompts in the Reflection Room.",
+      "items": [
+        "Choose a page",
+        "Find a quiet moment",
+        "Write at your own pace"
+      ],
+      "keywords": [
+        "journal prompts for healing",
+        "self worth quotes",
+        "healing quotes",
+        "inner child healing",
+        "printable journal",
+        "healing journal"
+      ]
+    },
+    {
+      "id": "s19",
+      "theme": "solen",
+      "template": "art",
+      "board": "kids",
+      "link": "solen",
+      "title": "Screen-Free Activities for Kids and Quiet Pages for Grown-Ups: A Little Time for Imagination",
+      "description": "Activities for young explorers and printable reflection pages for grown-ups. Free Solen activity pack and free Reflection Room on Jamie Nicole's site.",
+      "keywords": [
+        "screen free activities for kids",
+        "activities for kids ages 5-7",
+        "kindergarten activities",
+        "printable activities for kids"
+      ],
+      "art": "activity_book",
+      "pill": "SCREEN-FREE · AGES 5 TO 7",
+      "headline": "A little time for imagination",
+      "sub": "Free Solen activity pack · free reflection pages for grown-ups"
+    }
+  ],
+  "board_descriptions": {
+    "kids": "Screen-free activities for kids ages 5 to 7: free printable dragon and space activity pages, coloring, dot-to-dots, puzzles and quiet-time ideas for kindergarten and first grade, from the world of Solen.",
+    "solen": "Dragon books and space books for kids: Solen and the Treasure Beyond Gold, a dragon adventure picture book about curiosity, friendship and self-worth, plus bedtime story moments and gift ideas for young readers.",
+    "healing": "Journal prompts for healing and self-worth: gentle quotes, inner child and self-reflection prompts, and free printable pages from Jamie Nicole, author of the survival memoir I Am Enough."
   },
-  {
-   "id": "r02",
-   "theme": "memoir",
-   "template": "prompt",
-   "board": "healing",
-   "link": "reflection",
-   "prompt": "When you feel rejected, ignored, or criticized, whose voice do you hear first?",
-   "title": "Journal Prompt for Healing: Whose Voice Do You Hear First?",
-   "description": "A reflection prompt about the inner critic and where it comes from. One of five free journal prompts inspired by the memoir I Am Enough. Read them in the Reflection Room on Jamie Nicole's site. No signup required.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
+  "videos": {
+    "v_solen_flight": "https://d8j0ntlcm91z4.cloudfront.net/user_34LxBOdekvkYMKAtTchyOigzDfd/hf_20260925_064229_7b53caeb-0b6d-4e69-b3c1-6c88200aaf85.mp4",
+    "v_milo": "https://d8j0ntlcm91z4.cloudfront.net/user_34LxBOdekvkYMKAtTchyOigzDfd/hf_20260925_110407_337aaf3f-375a-456b-afd1-14a8bf628eaf.mp4",
+    "v_telescope": "https://d8j0ntlcm91z4.cloudfront.net/user_34LxBOdekvkYMKAtTchyOigzDfd/hf_20260925_061749_74d7d14a-1b04-491b-b0b5-23e41c88fca6.mp4"
   },
-  {
-   "id": "s04",
-   "theme": "solen",
-   "template": "list",
-   "art": "activity_book",
-   "board": "kids",
-   "link": "solen",
-   "headline": "Winter break activities for 5 to 7 year olds",
-   "items": [
-    "Explore a hidden world",
-    "Color dragons and stars",
-    "Connect the dots",
-    "Solve puzzles",
-    "Imagine your own adventure"
-   ],
-   "title": "Screen-Free Winter Break Activities for 5, 6 and 7 Year Olds",
-   "description": "Calm, screen-free activities for winter break: explore, color, connect, solve and imagine with Solen the dragon. Solen Explore & Discover has 18 activities for ages 5 to 7, in paperback or as a printable PDF. Free 7-page sample pack on the author site.",
-   "keywords": [
-    "screen free activities for kids",
-    "activities for kids ages 5-7",
-    "kindergarten activities",
-    "printable activities for kids",
-    "winter break activities for kids"
-   ]
-  },
-  {
-   "id": "r03",
-   "theme": "memoir",
-   "template": "quote",
-   "board": "healing",
-   "link": "reflection",
-   "quote": "Your needs do not make you difficult.",
-   "attribution": "Jamie Nicole",
-   "title": "Self-Worth Quote for Healing: Your Needs Do Not Make You Difficult",
-   "description": "For anyone who learned to apologize for having needs. From the free Reflection Room on Jamie Nicole's site, with five gentle journal prompts inspired by her memoir I Am Enough.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s05",
-   "theme": "solen",
-   "template": "art",
-   "art": "solen_hero",
-   "board": "solen",
-   "link": "solen",
-   "pill": "A GIFT FOR YOUNG DRAGON LOVERS",
-   "headline": "For the kid who loves dragons",
-   "sub": "Storybook · activity book · free printable pack",
-   "title": "Gift Idea for Kids Who Love Dragons: Solen Storybook and Activity Book",
-   "description": "A dragon gift set for young readers: Solen and the Treasure Beyond Gold, a heartfelt fantasy adventure, plus Solen Explore & Discover, an activity book for ages 5 to 7. Start with the free printable pack on the author site.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories",
-    "gifts for kids who love dragons",
-    "christmas gifts for kids"
-   ]
-  },
-  {
-   "id": "r04",
-   "theme": "memoir",
-   "template": "prompt",
-   "board": "healing",
-   "link": "reflection",
-   "prompt": "What helps you feel safe in the present: a sound, scent, texture, place, routine, or person?",
-   "title": "Journal Prompt for Feeling Safe: What Grounds You Right Now?",
-   "description": "A grounding journal prompt about safety in the present moment. One of five free reflection prompts inspired by the memoir I Am Enough. No signup, nothing collected. Read at your own pace.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s06",
-   "theme": "solen",
-   "template": "quote",
-   "board": "solen",
-   "link": "solen",
-   "quote": "The greatest adventures often begin with curiosity.",
-   "attribution": "from the world of Solen",
-   "title": "Quote for Kids About Curiosity: The Greatest Adventures Begin with Curiosity",
-   "description": "A quote for curious kids from Solen and the Treasure Beyond Gold, a fantasy adventure about two friends, a dragon of light and a hidden world beyond their attic door. Free printable activity pack on the author site.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories"
-   ]
-  },
-  {
-   "id": "s07",
-   "theme": "solen",
-   "template": "list",
-   "art": "solen_hero",
-   "board": "solen",
-   "link": "solen",
-   "headline": "Meet the friends of Solen",
-   "items": [
-    "Solen: guardian of the hidden skies",
-    "Milo: a ragdoll cat with mysterious instincts",
-    "Enzo and Christian: two friends whose curiosity opened the path"
-   ],
-   "title": "Meet the Characters of Solen: A Dragon, a Ragdoll Cat and Two Curious Friends",
-   "description": "Solen is a dragon of light and balance. Milo is a quiet ragdoll cat who always seems to know more than he says. Enzo and Christian are two friends who find a hidden doorway in their attic. Meet them in Solen and the Treasure Beyond Gold.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories"
-   ]
-  },
-  {
-   "id": "r05",
-   "theme": "memoir",
-   "template": "quote",
-   "board": "healing",
-   "link": "reflection",
-   "quote": "Your pain does not need someone else's permission to be real.",
-   "attribution": "Jamie Nicole",
-   "title": "Healing Quote About Pain and Validation: Your Pain Does Not Need Permission to Be Real",
-   "description": "A validating reminder from the Reflection Room, a free space with five journal prompts inspired by the memoir I Am Enough by Jamie Nicole.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s08",
-   "theme": "solen",
-   "template": "art",
-   "art": "activity_book",
-   "board": "kids",
-   "link": "solen",
-   "pill": "NO PRINTER NEEDED",
-   "headline": "A road trip activity book for ages 5 to 7",
-   "sub": "48 pages · 18 activities · answer keys included",
-   "title": "Road Trip Activity Book for Kids Ages 5 to 7, No Printer Needed",
-   "description": "Holiday travel coming up? Solen Explore & Discover is a 48-page paperback activity book with 18 dragon and space activities, a short comic, grown-up guidance and answer keys. Toss it in the car bag.",
-   "keywords": [
-    "screen free activities for kids",
-    "activities for kids ages 5-7",
-    "kindergarten activities",
-    "printable activities for kids",
-    "road trip activities for kids",
-    "travel activities for kids"
-   ]
-  },
-  {
-   "id": "s09",
-   "theme": "solen",
-   "template": "art",
-   "art": "yt_stars",
-   "board": "solen",
-   "link": "solen",
-   "pill": "FOR CURIOUS KIDS",
-   "headline": "What if stars aren't just balls of gas?",
-   "sub": "Wonder and starlight from the world of Solen",
-   "title": "Space Wonder for Kids: What If Stars Aren't Just Balls of Gas?",
-   "description": "A question to spark wonder at bedtime, from the world of Solen. Pair it with the space and dragon activities in Solen Explore & Discover, or start with the free printable pack.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories"
-   ]
-  },
-  {
-   "id": "r06",
-   "theme": "memoir",
-   "template": "art",
-   "art": "memoir_cover",
-   "board": "healing",
-   "link": "memoir",
-   "pill": "A MEMOIR OF SURVIVAL AND SELF-WORTH",
-   "headline": "How childhood shapes the way we measure our worth",
-   "sub": "I Am Enough by Jamie Nicole",
-   "title": "I Am Enough: A Survival Memoir About Childhood Trauma, Patterns and Self-Worth",
-   "description": "Jamie Nicole's memoir explores how childhood trauma can shape adult relationships, repeated patterns and the way we learn to measure our worth, and what it took to break those cycles and reclaim her voice. Paperback and Kindle.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing",
-    "books about childhood trauma",
-    "survival memoir"
-   ]
-  },
-  {
-   "id": "s10",
-   "theme": "solen",
-   "template": "art",
-   "art": "activity_book",
-   "board": "kids",
-   "link": "solen",
-   "pill": "PRINTABLE PDF · PRINT AT HOME",
-   "headline": "Printable activity pages for kindergarten and first grade",
-   "sub": "27 US Letter pages · 18 activities",
-   "title": "Printable Activity Pages for Kindergarten and First Grade: Dragon and Space Theme",
-   "description": "27 printable US Letter pages with 18 activities for ages 5 to 7: coloring, dot-to-dots, puzzles and more from the world of Solen. Instant digital download, print as many as your kids need at home.",
-   "keywords": [
-    "screen free activities for kids",
-    "activities for kids ages 5-7",
-    "kindergarten activities",
-    "printable activities for kids",
-    "first grade worksheets",
-    "kindergarten printables"
-   ]
-  },
-  {
-   "id": "r07",
-   "theme": "memoir",
-   "template": "prompt",
-   "board": "healing",
-   "link": "reflection",
-   "prompt": "What truth about your own experience have you minimized because someone told you it was not important?",
-   "title": "Journal Prompt: What Have You Minimized About Your Own Story?",
-   "description": "A reflection prompt about believing yourself. From the free Reflection Room on Jamie Nicole's site, five journal prompts inspired by her memoir I Am Enough.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s11",
-   "theme": "solen",
-   "template": "art",
-   "art": "yt_constellation",
-   "board": "solen",
-   "link": "solen",
-   "pill": "BEDTIME WONDER",
-   "headline": "A living constellation over the canyon",
-   "sub": "From the world of Solen",
-   "title": "Dreamy Bedtime Story Moment for Kids: A Living Constellation in the Night Sky",
-   "description": "A starry moment from the world of Solen, a dragon of light who guards the hidden skies. Read the full adventure in Solen and the Treasure Beyond Gold, or try the free printable activity pack.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories"
-   ]
-  },
-  {
-   "id": "r08",
-   "theme": "memoir",
-   "template": "quote",
-   "board": "healing",
-   "link": "reflection",
-   "quote": "You do not have to solve your entire past today.",
-   "attribution": "Jamie Nicole",
-   "title": "Gentle Healing Quote: You Do Not Have to Solve Your Entire Past Today",
-   "description": "Healing is not a race. A gentle reminder from the Reflection Room, a free page of five journal prompts inspired by the memoir I Am Enough.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s12",
-   "theme": "solen",
-   "template": "art",
-   "board": "solen",
-   "link": "solen",
-   "title": "Dragon Book Quote for Kids: The Wisest Guide Doesn't Have Wings",
-   "description": "A little wisdom for young readers from the world of Solen, where a dragon of light, a mysterious ragdoll cat and two curious friends share a hidden adventure. Free printable activity pack on the author site.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories"
-   ],
-   "art": "yt_guide",
-   "pill": "FROM THE WORLD OF SOLEN",
-   "headline": "The wisest guide doesn't have wings",
-   "sub": "Solen and the Treasure Beyond Gold · a dragon adventure for young readers"
-  },
-  {
-   "id": "r09",
-   "theme": "memoir",
-   "template": "list",
-   "board": "healing",
-   "link": "reflection",
-   "headline": "5 journal prompts for healing old patterns",
-   "items": [
-    "What you learned about asking for help",
-    "Whose voice you hear when criticized",
-    "A pattern that felt familiar but not safe",
-    "A truth you have minimized",
-    "What helps you feel safe now"
-   ],
-   "title": "5 Journal Prompts for Healing Old Patterns and Rebuilding Self-Worth",
-   "description": "Five free reflection prompts inspired by the memoir I Am Enough: asking for help, the inner critic, familiar patterns, believing yourself and feeling safe. Copy them into your journal. No signup, nothing submitted.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s13",
-   "theme": "solen",
-   "template": "art",
-   "art": "solen_book",
-   "board": "solen",
-   "link": "solen",
-   "pill": "BEGAN AS A STORY BETWEEN MOTHER AND SON",
-   "headline": "A story first imagined by a mom and her son",
-   "sub": "Solen and the Treasure Beyond Gold",
-   "title": "A Dragon Story First Imagined by a Mom and Her Son: Solen and the Treasure Beyond Gold",
-   "description": "Solen began as a shared world of dragons, wonder and adventure imagined by author Jamie Nicole and her son. Now it is a children's fantasy book about curiosity, courage, kindness and treasures beyond gold.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories"
-   ]
-  },
-  {
-   "id": "r10",
-   "theme": "memoir",
-   "template": "quote",
-   "board": "healing",
-   "link": "reflection",
-   "quote": "Your worth was never something another person had the authority to give or take away.",
-   "attribution": "Jamie Nicole",
-   "title": "Self-Worth Quote: Your Worth Was Never Theirs to Take",
-   "description": "A reminder for anyone who has measured their worth through someone else's eyes. From the free Reflection Room inspired by the memoir I Am Enough by Jamie Nicole.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s14",
-   "theme": "solen",
-   "template": "list",
-   "art": "solen_hero",
-   "board": "kids",
-   "link": "solen",
-   "headline": "Quiet-time ideas for kids who love dragons",
-   "items": [
-    "Read a dragon adventure together",
-    "Color a page from the free pack",
-    "Join the dots to find a star",
-    "Draw your own hidden world"
-   ],
-   "title": "Quiet-Time Ideas for Kids Who Love Dragons (Free Printables)",
-   "description": "Easy, calm quiet-time ideas for dragon-loving kids ages 5 to 7, with a free 7-page printable pack from the world of Solen. Perfect for afternoons, rainy days and holiday breaks.",
-   "keywords": [
-    "screen free activities for kids",
-    "activities for kids ages 5-7",
-    "kindergarten activities",
-    "printable activities for kids"
-   ]
-  },
-  {
-   "id": "r11",
-   "theme": "memoir",
-   "template": "prompt",
-   "board": "healing",
-   "link": "reflection",
-   "prompt": "Think about a relationship that felt familiar, even when it did not feel safe. What pattern can you see now?",
-   "title": "Journal Prompt on Familiar Patterns in Relationships",
-   "description": "A reflection prompt about recognizing old patterns without blaming yourself. One of five free journal prompts inspired by the memoir I Am Enough by Jamie Nicole.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s15",
-   "theme": "solen",
-   "template": "art",
-   "art": "solen_hero",
-   "board": "solen",
-   "link": "solen",
-   "pill": "A STORY ABOUT WHAT REALLY MATTERS",
-   "headline": "Teach kids the treasure that's worth more than gold",
-   "sub": "Friendship · courage · kindness · self-worth",
-   "title": "A Children's Book About Self-Worth, Friendship and Kindness: Solen",
-   "description": "Solen and the Treasure Beyond Gold is a heartfelt fantasy adventure about curiosity, courage, kindness and the treasures that matter more than gold. A gentle way to talk with kids about friendship and self-worth.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories"
-   ]
-  },
-  {
-   "id": "r12",
-   "theme": "memoir",
-   "template": "art",
-   "art": "memoir_cover",
-   "board": "healing",
-   "link": "memoir",
-   "pill": "NOW AVAILABLE",
-   "headline": "A survival memoir about reclaiming your voice",
-   "sub": "I Am Enough by Jamie Nicole",
-   "title": "I Am Enough: A Survival Memoir About Reclaiming Your Voice",
-   "description": "Jamie Nicole shares what it took to break painful cycles, reclaim her voice and stop looking outside herself for validation. Paperback and Kindle. Free reflection prompts on her site.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing",
-    "survival memoir",
-    "books by women"
-   ]
-  },
-  {
-   "id": "s16",
-   "theme": "solen",
-   "template": "quote",
-   "board": "solen",
-   "link": "solen",
-   "title": "Milo the Ragdoll Cat: A Mysterious Guide in a Kids' Dragon Adventure",
-   "description": "Milo is a wandering ragdoll cat with mysterious instincts, and one of the heroes of Solen and the Treasure Beyond Gold. A fantasy adventure for young readers who love cats and dragons.",
-   "quote": "A ragdoll cat who always seems to know more than he says.",
-   "attribution": "Milo, from the world of Solen",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories",
-    "ragdoll cat"
-   ]
-  },
-  {
-   "id": "r13",
-   "theme": "memoir",
-   "template": "list",
-   "board": "healing",
-   "link": "reflection",
-   "headline": "A quiet space to listen to yourself",
-   "items": [
-    "5 free reflection prompts",
-    "No signup required",
-    "Nothing is submitted",
-    "Read at your own pace"
-   ],
-   "title": "Free Journal Prompts for Self-Reflection: The Reflection Room",
-   "description": "A calm, free page with five reflection prompts inspired by the memoir I Am Enough. Choose one, copy it or save all five. No signup and nothing collected.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s17",
-   "theme": "solen",
-   "template": "art",
-   "art": "activity_book",
-   "board": "kids",
-   "link": "solen",
-   "pill": "SPACE PUZZLES AND COLORING",
-   "headline": "Space activities for kids: stars, rockets and dragons",
-   "sub": "18 activities for ages 5 to 7",
-   "title": "Space Activities for Kids Ages 5 to 7: Puzzles, Dot-to-Dots and Coloring",
-   "description": "Dot-to-dot stars, rockets and telescopes, coloring pages and puzzles with a dragon guide. Solen Explore & Discover, in paperback or as a printable PDF for home and homeschool.",
-   "keywords": [
-    "screen free activities for kids",
-    "activities for kids ages 5-7",
-    "kindergarten activities",
-    "printable activities for kids"
-   ]
-  },
-  {
-   "id": "r14",
-   "theme": "memoir",
-   "template": "prompt",
-   "board": "healing",
-   "link": "reflection",
-   "prompt": "What did you learn as a child about what happened when you asked for comfort, protection, or help?",
-   "title": "Inner Child Journal Prompt: What Did You Learn About Asking for Help?",
-   "description": "A reflection prompt about how childhood lessons shape what we let ourselves ask for today. From the free Reflection Room inspired by the memoir I Am Enough.",
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing"
-   ]
-  },
-  {
-   "id": "s18",
-   "theme": "solen",
-   "template": "art",
-   "art": "solen_hero",
-   "board": "kids",
-   "link": "solen",
-   "pill": "FREE PRINTABLE PACK",
-   "headline": "Print, color and explore with Solen the dragon",
-   "sub": "7 free pages · download on the author site",
-   "title": "Free Dragon Coloring and Activity Printables for Kids",
-   "description": "Grab seven free printable pages from the world of Solen. When your kids want more, Solen Explore & Discover has 18 activities for ages 5 to 7.",
-   "keywords": [
-    "screen free activities for kids",
-    "activities for kids ages 5-7",
-    "kindergarten activities",
-    "printable activities for kids"
-   ]
-  },
-  {
-   "id": "r15",
-   "theme": "memoir",
-   "template": "list",
-   "board": "healing",
-   "link": "reflection",
-   "headline": "When survival is over, what comes next?",
-   "title": "When Survival Is Over: A Printable Reflection Journal for Healing",
-   "description": "A printable reflection journal from Jamie Nicole, author of I Am Enough. Choose a page, find a quiet moment and write at your own pace. Start with five free prompts in the Reflection Room.",
-   "items": [
-    "Choose a page",
-    "Find a quiet moment",
-    "Write at your own pace"
-   ],
-   "keywords": [
-    "journal prompts for healing",
-    "self worth quotes",
-    "healing quotes",
-    "inner child healing",
-    "printable journal",
-    "healing journal"
-   ]
-  },
-  {
-   "id": "s19",
-   "theme": "solen",
-   "template": "art",
-   "board": "kids",
-   "link": "solen",
-   "title": "Screen-Free Activities for Kids and Quiet Pages for Grown-Ups: A Little Time for Imagination",
-   "description": "Activities for young explorers and printable reflection pages for grown-ups. Free Solen activity pack and free Reflection Room on Jamie Nicole's site.",
-   "keywords": [
-    "screen free activities for kids",
-    "activities for kids ages 5-7",
-    "kindergarten activities",
-    "printable activities for kids"
-   ],
-   "art": "activity_book",
-   "pill": "SCREEN-FREE · AGES 5 TO 7",
-   "headline": "A little time for imagination",
-   "sub": "Free Solen activity pack · free reflection pages for grown-ups"
-  }
- ],
- "board_descriptions": {
-  "kids": "Screen-free activities for kids ages 5 to 7: free printable dragon and space activity pages, coloring, dot-to-dots, puzzles and quiet-time ideas for kindergarten and first grade, from the world of Solen.",
-  "solen": "Dragon books and space books for kids: Solen and the Treasure Beyond Gold, a dragon adventure picture book about curiosity, friendship and self-worth, plus bedtime story moments and gift ideas for young readers.",
-  "healing": "Journal prompts for healing and self-worth: gentle quotes, inner child and self-reflection prompts, and free printable pages from Jamie Nicole, author of the survival memoir I Am Enough."
- },
- "videos": {
-  "v_solen_flight": "https://d8j0ntlcm91z4.cloudfront.net/user_34LxBOdekvkYMKAtTchyOigzDfd/hf_20260925_064229_7b53caeb-0b6d-4e69-b3c1-6c88200aaf85.mp4",
-  "v_milo": "https://d8j0ntlcm91z4.cloudfront.net/user_34LxBOdekvkYMKAtTchyOigzDfd/hf_20260925_110407_337aaf3f-375a-456b-afd1-14a8bf628eaf.mp4",
-  "v_telescope": "https://d8j0ntlcm91z4.cloudfront.net/user_34LxBOdekvkYMKAtTchyOigzDfd/hf_20260925_061749_74d7d14a-1b04-491b-b0b5-23e41c88fca6.mp4"
- },
- "video_pins": [
-  {
-   "id": "v01",
-   "video": "v_solen_flight",
-   "thumb_seconds": 3,
-   "board": "solen",
-   "link": "solen",
-   "title": "Dragon Book for Kids Comes to Life: Solen, the Constellation Dragon",
-   "description": "Meet Solen, the star-bright dragon from Solen and the Treasure Beyond Gold. A dragon adventure picture book for young readers about curiosity, friendship and the treasure that matters most. Free printable activity pages for kids on the website.",
-   "keywords": [
-    "dragon books for kids",
-    "children's books about dragons",
-    "picture books",
-    "bedtime stories",
-    "gift ideas for kids"
-   ]
-  },
-  {
-   "id": "v02",
-   "video": "v_milo",
-   "thumb_seconds": 2,
-   "board": "solen",
-   "link": "solen",
-   "title": "Milo the Ragdoll Cat: A Mysterious Guide from a Kids' Dragon Adventure Book",
-   "description": "Milo is a ragdoll cat who always seems to know more than he says. Meet him in Solen and the Treasure Beyond Gold, a dragon adventure for young readers. Free dragon and space printables for kids on the website.",
-   "keywords": [
-    "ragdoll cat",
-    "dragon books for kids",
-    "picture books",
-    "bedtime stories",
-    "children's books"
-   ]
-  },
-  {
-   "id": "v03",
-   "video": "v_telescope",
-   "thumb_seconds": 2,
-   "board": "kids",
-   "link": "solen",
-   "title": "Space Wonder for Kids: A Telescope, Starlight and a Dragon Story Waiting to Begin",
-   "description": "Some adventures start with a telescope and a little curiosity. Solen and the Treasure Beyond Gold is a dragon and space adventure for young readers, with free printable space and dragon activity pages for kids ages 5 to 7.",
-   "keywords": [
-    "space activities for kids",
-    "space books for kids",
-    "screen free activities for kids",
-    "dragon books for kids",
-    "activities for kids ages 5-7"
-   ]
-  }
- ]
+  "video_pins": [
+    {
+      "id": "v01",
+      "video": "v_solen_flight",
+      "thumb_seconds": 3,
+      "board": "solen",
+      "link": "solen",
+      "title": "Dragon Book for Kids Comes to Life: Solen, the Constellation Dragon",
+      "description": "Meet Solen, the star-bright dragon from Solen and the Treasure Beyond Gold. A dragon adventure picture book for young readers about curiosity, friendship and the treasure that matters most. Free printable activity pages for kids on the website.",
+      "keywords": [
+        "dragon books for kids",
+        "children's books about dragons",
+        "picture books",
+        "bedtime stories",
+        "gift ideas for kids"
+      ]
+    },
+    {
+      "id": "v02",
+      "video": "v_milo",
+      "thumb_seconds": 2,
+      "board": "solen",
+      "link": "solen",
+      "title": "Milo the Ragdoll Cat: A Mysterious Guide from a Kids' Dragon Adventure Book",
+      "description": "Milo is a ragdoll cat who always seems to know more than he says. Meet him in Solen and the Treasure Beyond Gold, a dragon adventure for young readers. Free dragon and space printables for kids on the website.",
+      "keywords": [
+        "ragdoll cat",
+        "dragon books for kids",
+        "picture books",
+        "bedtime stories",
+        "children's books"
+      ]
+    },
+    {
+      "id": "v03",
+      "video": "v_telescope",
+      "thumb_seconds": 2,
+      "board": "kids",
+      "link": "solen",
+      "title": "Space Wonder for Kids: A Telescope, Starlight and a Dragon Story Waiting to Begin",
+      "description": "Some adventures start with a telescope and a little curiosity. Solen and the Treasure Beyond Gold is a dragon and space adventure for young readers, with free printable space and dragon activity pages for kids ages 5 to 7.",
+      "keywords": [
+        "space activities for kids",
+        "space books for kids",
+        "screen free activities for kids",
+        "dragon books for kids",
+        "activities for kids ages 5-7"
+      ]
+    }
+  ]
 }

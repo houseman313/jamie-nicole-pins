@@ -12,3 +12,7 @@ The build copies the Higgsfield clips listed in pins.json "videos" into videos/.
 `python3 scripts/make_schedule.py OWNER/REPO START --video-start YYYY-MM-DD` and upload
 pinterest_video_bulk.csv in Pinterest: Settings > Import content > Upload .csv. Keep the dates
 within 30 days of the upload.
+
+## Video stills as art
+
+`stills/` holds frames taken from the Higgsfield videos. An art value in `pins.json` that doesn't start with `http` is a path inside this repo, and `scripts/fetch_art.py` copies it into `art/` instead of downloading it.
