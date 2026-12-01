@@ -1,0 +1,26 @@
+name: Build pins
+on:
+  push:
+    branches: [main]
+    paths: ["pins.json", "scripts/**", "fonts/**", ".github/workflows/build-pins.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow==11.3.0
+      - run: python scripts/fetch_art.py
+      - run: python scripts/build_pins.py
+      - name: Commit pins
+        run: |
+          git config user.name "pin-builder"
+          git config user.email "pin-builder@users.noreply.github.com"
+          git add pins/*.png videos/*.mp4
+          git diff --cached --quiet || git commit -m "Build pins"
+          git push
